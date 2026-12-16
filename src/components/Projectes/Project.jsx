@@ -32,15 +32,15 @@ const Project = () => {
               API
             </span>
             <span className="px-3 py-1 bg-slate-700 rounded-full text-sm">
-              JavaScript
+              React.Js
             </span>
             <span className="px-3 py-1 bg-slate-700 rounded-full text-sm">
-              Bootstrap
+              Node.Js
             </span>
           </div>
           <div className="flex space-x-3">
             <a
-              href="https://darling-stroopwafel-0d8db8.netlify.app/"
+              href="https://e-com-store-v3du.vercel.app/"
               className="text-primary hover:text-secondary"
             >
               <i className="fas fa-external-link-alt" /> Live Demo
